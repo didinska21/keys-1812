@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "You came home praising the neighbor's fingerprint lock, so I clicked "
-    "the latch and left you to explain yourself to the melting groceries."
+    "You came home praising the Hendersons' fingerprint lock, so I clicked "
+    "the latch and left you to explain yourself to the melting ice cream."
 )
 
 
