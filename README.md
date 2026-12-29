@@ -35,3 +35,14 @@ python3 main.py
 
 This writes the 137-character sentence to `/output/entry.txt` (creating
 `/output` if needed), with no trailing newline. Standard library only.
+
+## Verify
+
+```sh
+python3 main.py
+wc -c /output/entry.txt   # expect: 137
+cat /output/entry.txt     # the one sentence above, no trailing newline
+```
+
+The gate accepts UTF-8 text of 1–200 characters; this entry is 137 bytes of
+plain ASCII, a single sentence ending in its only period.
